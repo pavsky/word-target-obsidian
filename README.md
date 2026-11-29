@@ -1,4 +1,4 @@
-# word-target-obsidian
+# Session Word Target
 
 An Obsidian plugin to set a word target for the session. No gamification, no dark patterns.
 
