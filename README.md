@@ -51,7 +51,7 @@ Then copy `main.js`, `manifest.json` and `styles.css` into `.obsidian/plugins/se
 
 ## Releasing
 
-Bump the version with `npm version patch` (updates `manifest.json` and `versions.json`), then push the tag: `git push --follow-tags`. The GitHub Action builds the plugin and attaches `main.js`, `manifest.json` and `styles.css` to a release.
+Bump the version with `npm version patch` (updates `manifest.json` and `versions.json`), then push the tag with `git push --follow-tags` (or run the **Release** workflow manually from the Actions tab). The GitHub Action builds the plugin and attaches `main.js`, `manifest.json` and `styles.css` to a release.
 
 ## License
 
