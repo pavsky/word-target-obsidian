@@ -1,0 +1,27 @@
+{
+  "name": "word-target-obsidian",
+  "version": "1.0.0",
+  "description": "Set a word target for a writing session and track only the words you add.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "version": "node version-bump.mjs && git add manifest.json versions.json"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "word count",
+    "writing"
+  ],
+  "author": "pavsky",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.14.4",
+    "tslib": "^2.6.2",
+    "typescript": "^5.4.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "session-word-target",
+  "name": "Session Word Target",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Set a word target for a writing session and track only the words you add, across any notes.",
+  "author": "pavsky",
+  "authorUrl": "https://github.com/pavsky",
+  "isDesktopOnly": false
+}

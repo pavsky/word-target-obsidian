@@ -1,0 +1,18 @@
+.swt-status {
+  cursor: pointer;
+}
+
+.swt-status.swt-met {
+  color: var(--color-green);
+}
+
+.swt-modal-input {
+  width: 100%;
+  margin: 0.5em 0 1em;
+}
+
+.swt-modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5em;
+}
