@@ -4,6 +4,8 @@ An Obsidian plugin to set a word target for the session. No gamification, no dar
 
 **Session Word Target** counts only the words you *add* after you start a session, across any notes you edit. Text that was already there doesn't count.
 
+<img width="287" height="129" alt="Screenshot 2026-12-03 at 12 21 44" src="https://github.com/user-attachments/assets/304f8d4d-406f-43d8-a93e-a547fb63430e" />
+
 ## How it works
 
 - **Start:** right-click in any note and choose **Session Word Target** (the ➕ item), or run **Start session word target** from the command palette. Enter how many words you want to write and press **Start**.
